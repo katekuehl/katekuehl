@@ -17,4 +17,4 @@ Senior Flutter and mobile engineer. I'm the Lead App Engineer at [FieldKit](http
 
 **Elsewhere**
 
-[katekuehl.com](https://katekuehl.com) · [LinkedIn](https://www.linkedin.com/in/katekuehl/) · [Medium](https://medium.com/@katekuehl) · [YouTube](https://www.youtube.com/@katekuehl)
+[katekuehl.com](https://katekuehl.com) · [LinkedIn](https://www.linkedin.com/in/katekuehl/) · [Medium](https://medium.com/@katekuehl) · [YouTube](https://www.youtube.com/@katekuehl) · [katekuehl@gmail.com](mailto:katekuehl@gmail.com)
