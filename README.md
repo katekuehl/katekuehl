@@ -11,6 +11,8 @@ Senior Flutter and mobile engineer. I'm the Lead App Engineer at [FieldKit](http
 
 **Selected projects**
 
+- [FieldKit app](https://github.com/katekuehl/patina): the Flutter app, with a Rust core, for setting up FieldKit stations in the field, calibrating sensors and syncing their data. On the [App Store](https://apps.apple.com/us/app/fieldkit-org/id1463631293) and [Google Play](https://play.google.com/store/apps/details?id=com.fieldkit)
+- [ArtCam](https://github.com/katekuehl/artcam-desktop): a desktop photo booth that repaints webcam photos in the style of famous paintings, entirely on your own computer (Python, Qt, ONNX Runtime)
 - [namwingwe.org](https://github.com/katekuehl/namwingwe.org): the Namwingwe TechRise website (React, TypeScript, Supabase)
 - [MobileMarketAlerts](https://github.com/katekuehl/MobileMarketAlerts): text alert signup for nearby farmers markets, free meals and food shelves, built with a team at Hack the Gap 2021
 - [graphic-menus](https://github.com/katekuehl/graphic-menus): early SwiftUI prototype for seeing photos of the dishes on a restaurant menu
